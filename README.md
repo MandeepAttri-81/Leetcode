@@ -187,4 +187,16 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/MandeepAttri-81/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MandeepAttri-81/Leetcode/tree/master/0191-number-of-1-bits) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
