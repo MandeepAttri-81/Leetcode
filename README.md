@@ -60,6 +60,7 @@
 | [3360-stone-removal-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MandeepAttri-81/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/MandeepAttri-81/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -135,6 +136,7 @@
 | [0011-container-with-most-water](https://github.com/MandeepAttri-81/Leetcode/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/MandeepAttri-81/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Depth-First Search
 |  |
 | ------- |
