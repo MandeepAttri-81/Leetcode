@@ -106,6 +106,7 @@
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/MandeepAttri-81/Leetcode/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/MandeepAttri-81/Leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -190,6 +191,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/MandeepAttri-81/Leetcode/tree/master/0155-min-stack) |
 | [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
