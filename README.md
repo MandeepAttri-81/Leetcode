@@ -28,6 +28,7 @@
 | [0012-integer-to-roman](https://github.com/MandeepAttri-81/Leetcode/tree/master/0012-integer-to-roman) |
 | [0141-linked-list-cycle](https://github.com/MandeepAttri-81/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 | [0011-container-with-most-water](https://github.com/MandeepAttri-81/Leetcode/tree/master/0011-container-with-most-water) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -107,6 +109,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/MandeepAttri-81/Leetcode/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/MandeepAttri-81/Leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -201,4 +204,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
