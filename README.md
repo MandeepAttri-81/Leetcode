@@ -22,6 +22,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/MandeepAttri-81/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2000-reverse-prefix-of-word](https://github.com/MandeepAttri-81/Leetcode/tree/master/2000-reverse-prefix-of-word) |
+| [3884-first-matching-character-from-both-ends](https://github.com/MandeepAttri-81/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MandeepAttri-81/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
+| [3884-first-matching-character-from-both-ends](https://github.com/MandeepAttri-81/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
