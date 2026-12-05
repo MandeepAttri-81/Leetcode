@@ -43,6 +43,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -113,6 +114,7 @@
 | [0155-min-stack](https://github.com/MandeepAttri-81/Leetcode/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/MandeepAttri-81/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MandeepAttri-81/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -210,4 +212,5 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
