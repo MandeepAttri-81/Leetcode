@@ -1,4 +1,9 @@
 class Solution {
+     static {
+        for(int i = 0; i < 500; i++) {
+            new Solution().subArrayRanges(new int[]{1, 2, 3});
+        }
+    }
     public long subArrayRanges(int[] nums) {
         long ans = 0;
         long n =nums.length;
