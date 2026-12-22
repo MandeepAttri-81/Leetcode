@@ -34,6 +34,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/MandeepAttri-81/Leetcode/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
@@ -96,6 +98,7 @@
 | ------- |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [3467-transform-array-by-parity](https://github.com/MandeepAttri-81/Leetcode/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -119,6 +122,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MandeepAttri-81/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MandeepAttri-81/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/MandeepAttri-81/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -160,6 +164,7 @@
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/MandeepAttri-81/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/MandeepAttri-81/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Depth-First Search
 |  |
