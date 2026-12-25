@@ -71,6 +71,7 @@
 | [0365-water-and-jug-problem](https://github.com/MandeepAttri-81/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
 | [3360-stone-removal-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -173,10 +174,12 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/MandeepAttri-81/Leetcode/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/MandeepAttri-81/Leetcode/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Bézout's Lemma
 |  |
 | ------- |
@@ -212,6 +215,7 @@
 | [0190-reverse-bits](https://github.com/MandeepAttri-81/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MandeepAttri-81/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/MandeepAttri-81/Leetcode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0868-binary-gap](https://github.com/MandeepAttri-81/Leetcode/tree/master/0868-binary-gap) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/MandeepAttri-81/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 ## Divide and Conquer
