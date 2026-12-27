@@ -53,6 +53,7 @@
 | [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1816-truncate-sentence](https://github.com/MandeepAttri-81/Leetcode/tree/master/1816-truncate-sentence) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -147,6 +148,7 @@
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/MandeepAttri-81/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MandeepAttri-81/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2000-reverse-prefix-of-word](https://github.com/MandeepAttri-81/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/MandeepAttri-81/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
@@ -165,6 +167,7 @@
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/MandeepAttri-81/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MandeepAttri-81/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -243,6 +246,7 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Data Stream
 |  |
