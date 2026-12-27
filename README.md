@@ -51,6 +51,7 @@
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/MandeepAttri-81/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -88,6 +89,7 @@
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/MandeepAttri-81/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/MandeepAttri-81/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -166,6 +168,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/MandeepAttri-81/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/MandeepAttri-81/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -248,6 +251,7 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/MandeepAttri-81/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MandeepAttri-81/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MandeepAttri-81/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
