@@ -78,6 +78,7 @@
 | [3360-stone-removal-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MandeepAttri-81/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/MandeepAttri-81/Leetcode/tree/master/3894-traffic-signal-color) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/MandeepAttri-81/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Sorting
 |  |
@@ -131,6 +132,7 @@
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MandeepAttri-81/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/MandeepAttri-81/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/MandeepAttri-81/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -165,6 +167,7 @@
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/MandeepAttri-81/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/MandeepAttri-81/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
