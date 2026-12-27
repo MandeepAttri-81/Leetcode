@@ -54,6 +54,7 @@
 | [1051-height-checker](https://github.com/MandeepAttri-81/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1816-truncate-sentence](https://github.com/MandeepAttri-81/Leetcode/tree/master/1816-truncate-sentence) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/MandeepAttri-81/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -75,6 +76,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3360-stone-removal-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MandeepAttri-81/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -96,6 +98,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/MandeepAttri-81/Leetcode/tree/master/0002-add-two-numbers) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -162,6 +165,7 @@
 | [0844-backspace-string-compare](https://github.com/MandeepAttri-81/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/MandeepAttri-81/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MandeepAttri-81/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
@@ -239,6 +243,7 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/MandeepAttri-81/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Data Stream
 |  |
 | ------- |
