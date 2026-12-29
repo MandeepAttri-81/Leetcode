@@ -78,6 +78,7 @@
 | [0365-water-and-jug-problem](https://github.com/MandeepAttri-81/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0507-perfect-number](https://github.com/MandeepAttri-81/Leetcode/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1518-water-bottles](https://github.com/MandeepAttri-81/Leetcode/tree/master/1518-water-bottles) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MandeepAttri-81/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
