@@ -268,4 +268,8 @@
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/MandeepAttri-81/Leetcode/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/MandeepAttri-81/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MandeepAttri-81/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
