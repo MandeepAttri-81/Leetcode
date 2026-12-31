@@ -35,6 +35,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/MandeepAttri-81/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/MandeepAttri-81/Leetcode/tree/master/0496-next-greater-element-i) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2399-check-distances-between-same-letters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2399-check-distances-between-same-letters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/MandeepAttri-81/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
@@ -61,6 +62,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/MandeepAttri-81/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/MandeepAttri-81/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/MandeepAttri-81/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2399-check-distances-between-same-letters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2399-check-distances-between-same-letters) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/MandeepAttri-81/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MandeepAttri-81/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -136,6 +138,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/MandeepAttri-81/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MandeepAttri-81/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MandeepAttri-81/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2399-check-distances-between-same-letters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2399-check-distances-between-same-letters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MandeepAttri-81/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/MandeepAttri-81/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3174-clear-digits](https://github.com/MandeepAttri-81/Leetcode/tree/master/3174-clear-digits) |
