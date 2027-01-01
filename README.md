@@ -110,6 +110,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/MandeepAttri-81/Leetcode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MandeepAttri-81/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Counting Sort
 |  |
@@ -275,4 +276,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/MandeepAttri-81/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MandeepAttri-81/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
